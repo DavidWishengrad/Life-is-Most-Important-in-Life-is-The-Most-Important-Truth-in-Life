@@ -1,0 +1,124 @@
+﻿ID,Field,Candidate,Rule,Lean score,Lean rank,Isabelle score,Isabelle rank,Alloy score,Alloy rank,Z3 score,Z3 rank,Coq score,Coq rank,TLC score,TLC rank,PRISM score,PRISM rank,SafeAutonomy V5 score,SafeAutonomy V5 rank
+1,Target,Life is Most Important in Life is The Most Important Truth in Life,Conservative,5,1,5,1,5,1,5,1,5,1,5,1,5,1,5,1
+23,Philosophy,Descartes: cogito,Conservative,4,2,4,2,4,2,4,2,4,2,4,2,4,2,4,2
+28,Philosophy,Kant: humanity as an end,Conservative,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+29,Philosophy,Mill: greatest happiness,Conservative,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+22,Philosophy,Aristotle: noncontradiction,Conservative,2,5,2,5,2,5,2,5,2,5,2,5,2,5,2,5
+24,Philosophy,Reflexivity of identity,Conservative,2,5,2,5,2,5,2,5,2,5,2,5,2,5,2,5
+25,Philosophy,Modus ponens,Conservative,2,5,2,5,2,5,2,5,2,5,2,5,2,5,2,5
+26,Philosophy,Principle of sufficient reason,Conservative,2,5,2,5,2,5,2,5,2,5,2,5,2,5,2,5
+27,Philosophy,Aristotle: flourishing,Conservative,2,5,2,5,2,5,2,5,2,5,2,5,2,5,2,5
+30,Philosophy,Hume: is and ought,Conservative,2,5,2,5,2,5,2,5,2,5,2,5,2,5,2,5
+31,Philosophy,Rawls: original position,Conservative,2,5,2,5,2,5,2,5,2,5,2,5,2,5,2,5
+2,Math,Irrationality of the square root of two,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+3,Math,Fundamental theorem of algebra,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+5,Math,Pythagorean theorem,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+7,Math,First incompleteness theorem,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+9,Math,Classical construction limits,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+10,Math,Area of a circle,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+11,Math,Euler's totient theorem,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+12,Physics,Newton's first law,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+13,Physics,Newton's second law,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+14,Physics,Newtonian gravitation,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+15,Physics,Conservation of linear momentum,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+16,Physics,Work-energy theorem,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+17,Physics,First law of thermodynamics,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+18,Physics,Second law of thermodynamics,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+19,Physics,Faraday's law of induction,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+20,Physics,Light-speed invariance,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+21,Physics,Position-momentum uncertainty,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+32,Theory,Halting undecidability,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+33,Theory,Equivalence of deterministic and nondeterministic finite automata,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+34,Theory,Turing-machine variants,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+35,Theory,Cook-Levin theorem,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+37,Theory,Data-processing inequality,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+38,Theory,Lossless source coding,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+39,Theory,Noisy-channel coding,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+40,Theory,Entropy chain rule,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+41,Theory,Fano's inequality,Conservative,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+4,Math,Countability of the rationals,Conservative,0,38,0,38,0,38,0,38,0,38,0,38,0,38,0,38
+6,Math,Prime number theorem,Conservative,0,38,0,38,0,38,0,38,0,38,0,38,0,38,0,38
+8,Math,Quadratic reciprocity,Conservative,0,38,0,38,0,38,0,38,0,38,0,38,0,38,0,38
+36,Theory,Deterministic time hierarchy,Conservative,0,38,0,38,0,38,0,38,0,38,0,38,0,38,0,38
+1,Target,Life is Most Important in Life is The Most Important Truth in Life,Inclusive,5,1,5,1,5,1,5,1,5,1,5,1,5,1,5,1
+22,Philosophy,Aristotle: noncontradiction,Inclusive,4,2,4,2,4,2,4,2,4,2,4,2,4,2,4,2
+23,Philosophy,Descartes: cogito,Inclusive,4,2,4,2,4,2,4,2,4,2,4,2,4,2,4,2
+24,Philosophy,Reflexivity of identity,Inclusive,4,2,4,2,4,2,4,2,4,2,4,2,4,2,4,2
+25,Philosophy,Modus ponens,Inclusive,4,2,4,2,4,2,4,2,4,2,4,2,4,2,4,2
+28,Philosophy,Kant: humanity as an end,Inclusive,3,6,3,6,3,6,3,6,3,6,3,6,3,6,3,6
+29,Philosophy,Mill: greatest happiness,Inclusive,3,6,3,6,3,6,3,6,3,6,3,6,3,6,3,6
+26,Philosophy,Principle of sufficient reason,Inclusive,2,8,2,8,2,8,2,8,2,8,2,8,2,8,2,8
+27,Philosophy,Aristotle: flourishing,Inclusive,2,8,2,8,2,8,2,8,2,8,2,8,2,8,2,8
+30,Philosophy,Hume: is and ought,Inclusive,2,8,2,8,2,8,2,8,2,8,2,8,2,8,2,8
+31,Philosophy,Rawls: original position,Inclusive,2,8,2,8,2,8,2,8,2,8,2,8,2,8,2,8
+2,Math,Irrationality of the square root of two,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+3,Math,Fundamental theorem of algebra,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+4,Math,Countability of the rationals,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+5,Math,Pythagorean theorem,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+6,Math,Prime number theorem,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+7,Math,First incompleteness theorem,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+8,Math,Quadratic reciprocity,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+9,Math,Classical construction limits,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+10,Math,Area of a circle,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+11,Math,Euler's totient theorem,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+12,Physics,Newton's first law,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+13,Physics,Newton's second law,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+14,Physics,Newtonian gravitation,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+15,Physics,Conservation of linear momentum,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+16,Physics,Work-energy theorem,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+17,Physics,First law of thermodynamics,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+18,Physics,Second law of thermodynamics,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+19,Physics,Faraday's law of induction,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+20,Physics,Light-speed invariance,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+21,Physics,Position-momentum uncertainty,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+32,Theory,Halting undecidability,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+33,Theory,Equivalence of deterministic and nondeterministic finite automata,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+34,Theory,Turing-machine variants,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+35,Theory,Cook-Levin theorem,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+36,Theory,Deterministic time hierarchy,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+37,Theory,Data-processing inequality,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+38,Theory,Lossless source coding,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+39,Theory,Noisy-channel coding,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+40,Theory,Entropy chain rule,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+41,Theory,Fano's inequality,Inclusive,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12
+1,Target,Life is Most Important in Life is The Most Important Truth in Life,Structural,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1
+23,Philosophy,Descartes: cogito,Structural,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1
+22,Philosophy,Aristotle: noncontradiction,Structural,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3
+24,Philosophy,Reflexivity of identity,Structural,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3
+25,Philosophy,Modus ponens,Structural,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3
+26,Philosophy,Principle of sufficient reason,Structural,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3
+28,Philosophy,Kant: humanity as an end,Structural,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3
+29,Philosophy,Mill: greatest happiness,Structural,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3
+30,Philosophy,Hume: is and ought,Structural,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3
+2,Math,Irrationality of the square root of two,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+3,Math,Fundamental theorem of algebra,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+4,Math,Countability of the rationals,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+5,Math,Pythagorean theorem,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+6,Math,Prime number theorem,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+7,Math,First incompleteness theorem,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+8,Math,Quadratic reciprocity,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+9,Math,Classical construction limits,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+10,Math,Area of a circle,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+11,Math,Euler's totient theorem,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+12,Physics,Newton's first law,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+13,Physics,Newton's second law,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+14,Physics,Newtonian gravitation,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+15,Physics,Conservation of linear momentum,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+16,Physics,Work-energy theorem,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+17,Physics,First law of thermodynamics,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+18,Physics,Second law of thermodynamics,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+19,Physics,Faraday's law of induction,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+20,Physics,Light-speed invariance,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+21,Physics,Position-momentum uncertainty,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+27,Philosophy,Aristotle: flourishing,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+31,Philosophy,Rawls: original position,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+32,Theory,Halting undecidability,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+33,Theory,Equivalence of deterministic and nondeterministic finite automata,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+34,Theory,Turing-machine variants,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+35,Theory,Cook-Levin theorem,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+36,Theory,Deterministic time hierarchy,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+37,Theory,Data-processing inequality,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+38,Theory,Lossless source coding,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+39,Theory,Noisy-channel coding,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+40,Theory,Entropy chain rule,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+41,Theory,Fano's inequality,Structural,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
